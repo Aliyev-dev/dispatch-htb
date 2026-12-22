@@ -1,0 +1,31 @@
+# ==========================================================================
+#  SPOILERS & SECRETS — never commit until the box is retired on HTB.
+#  These reveal the solution or contain live secrets/flags/keys.
+# ==========================================================================
+
+# full vulnerable machine source (reveals the intended chain)
+target/
+mongo/
+docker-compose.yml
+
+# solution & design
+WRITEUP.md
+DESIGN.md
+solver/
+
+# secrets, keys, flags
+**/keys/
+**/*.key
+**/id_*
+**/*_deploy
+**/*.pub
+**/.env
+**/user.txt
+**/root.txt
+**/*apikey*
+**/*secret*
+
+# misc
+.DS_Store
+node_modules/
+*.log
